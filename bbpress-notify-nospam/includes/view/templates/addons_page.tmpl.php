@@ -52,7 +52,7 @@ esc_html_e(
 					</ul>
 				</div>
 					<div class="desc column-description">
-					<?php echo esc_html( $p->short_description ); ?>
+					<?php echo wp_kses_post( $p->short_description ); ?>
 				</div>
 			</div>
 			<div class="plugin-card-bottom">

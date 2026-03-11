@@ -2,90 +2,96 @@
 Contributors: useStrict
 Donate link: https://www.paypal.me/usestrict
 Author URI: https://www.usestrict.net/
-Plugin URI: https://usestrict.net/2013/02/bbpress-notify-nospam/
+Plugin URI: https://usestrict.net/bbpress-notify-premium/
 Tags: bbpress, buddyboss, email notification, forum notifications, no spam
 Requires at least: 3.1
-Tested up to: 6.9.1
+Tested up to: 6.9.4
 Text Domain: bbpress-notify-nospam
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
-Stable Tag: 3.0.2
-Requires PHP: 5.6
+Stable Tag: 3.0.3
+Requires PHP: 7.4
+
 Powerful, customizable email notifications for bbPress and BuddyBoss forums — without the spam.
 
 
 == Description ==
-**bbPress Notify (No-Spam)** is the ultimate notification plugin for **bbPress** and **BuddyBoss** forums.  
-It replaces the limited default subscription system with a flexible, no-spam solution that gives your users **personalized, reliable email updates** about new topics and replies.  
+**bbPress Notify (No-Spam)** is the ultimate notification plugin for **bbPress** and **BuddyBoss** forums.
+It replaces the limited default subscription system with a flexible, no-spam solution that gives your users **personalized, reliable email updates** about new topics and replies.
 
-Stop flooding inboxes. With bbpnns you control exactly who gets notified, when, and how. Perfect for community managers, membership sites, and anyone who wants professional-grade forum notifications.  
-
-<strong>New!</strong> Join our Facebook Group to discuss all things bbpnns: <a href="https://www.facebook.com/groups/bbpressnotifynospam" target="_blank">Better Forum Notifications with bbPress Notify (No-Spam)</a>.  
+Stop flooding inboxes. With bbpnns you control exactly who gets notified, when, and how. Perfect for community managers, membership sites, and anyone who wants professional-grade forum notifications.
 
 = Key Features =
 
-- 📧 **Send professional emails** — Choose HTML, plain text, or multipart with image support.  
-- 🎯 **Target the right audience** — Notify by user roles (admins, moderators, members, etc.).  
-- 🚀 **Faster performance** — Background notifications prevent post-submission timeouts.  
-- 🧪 **Preview before sending** — Dry-run mode shows exactly who will receive notifications.  
-- 🔌 **Developer-friendly** — Dozens of filters and actions for easy customization.  
-- ✅ **BuddyBoss compatible** — Works out of the box with BuddyBoss forums.  
+- 📧 **Send professional emails** — Choose HTML, plain text, or multipart with image support.
+- 🎯 **Target the right audience** — Notify by user roles (admins, moderators, members, etc.).
+- 🚀 **Faster performance** — Background notifications prevent post-submission timeouts.
+- 🧪 **Preview before sending** — Dry-run mode shows exactly who will receive notifications.
+- 🔌 **Developer-friendly** — Dozens of filters and actions for easy customization.
+- ✅ **BuddyBoss compatible** — Works out of the box with BuddyBoss forums.
 
-<a href="https://usestrict.net/bbpress-notify-no-spam-documentation/" target="_blank">📖 View the full documentation</a>  
+<a href="https://usestrict.net/bbpress-notify-no-spam-documentation/" target="_blank">📖 View the full documentation</a>
+
+💡 Looking for advanced features like digests, reply-by-email, and membership integrations? <a href="https://usestrict.net/bbpress-notify-premium/?utm_source=wporg-readme&utm_medium=plugin&utm_campaign=top" target="_blank">See bbPress Notify Premium</a>
 
 
 == Premium Add-Ons ==
 
-Take bbpnns to the next level with powerful extensions:  
+Take bbpnns to the next level with powerful extensions:
 
-- **Reply by Email** – Post new topics or replies directly from your inbox.  
-- **Bulk Mailer** – Send thousands of notifications via Mailgun or SendGrid without server timeouts.  
-- **Digests** – Give users daily, weekly, or monthly summaries to reduce inbox noise.  
-- **Opt-Out** – One-click unsubscribe options for CAN-SPAM and CASL compliance.  
-- **Membership & LMS Bridges** – Integrate with BuddyPress, BuddyBoss, MemberPress, Ultimate Member, LearnDash, AccessAlly, Private Groups, and more.  
+- **Reply by Email** – Post new topics or replies directly from your inbox.
+- **Bulk Mailer** – Send notifications to thousands of users reliably — no timeouts, no dropped emails.
+- **Digests** – Give users daily, weekly, or monthly summaries to reduce inbox noise.
+- **Opt-Out** – One-click unsubscribe options for CAN-SPAM and CASL compliance.
+- **Membership & LMS Bridges** – Running a membership or LMS site? Keep notifications in sync with your access control layer. Supports BuddyPress, MemberPress, LearnDash, AccessAlly, Private Groups, and more.
 
-👉 Browse all premium add-ons here: <a href="https://usestrict.net/product-category/premium-wordpress-plugins/?utm_source=bbpnns-readme&utm_medium=wporg&utm_campaign=bbpnns" target="_blank">bbpnns Premium Add-Ons</a>  
+👉 Browse all premium add-ons here: <a href="https://usestrict.net/bbpress-notify-premium/?utm_source=wporg-readme&utm_medium=plugin&utm_campaign=bbpnns" target="_blank">bbPress Notify Premium</a>
 
 
 == Installation ==
 
-1. Upload the entire plugin folder to `/wp-content/plugins/`.  
-2. Activate the plugin through the “Plugins” menu in WordPress.  
-3. Go to **bbPress Notify (No-Spam) > Settings** in the main admin menu to configure.  
+1. Upload the entire plugin folder to `/wp-content/plugins/`.
+2. Activate the plugin through the "Plugins" menu in WordPress.
+3. Go to **bbPress Notify (No-Spam) > Settings** in the main admin menu to configure.
 
 
 == Frequently Asked Questions ==
 
-= Does it work with BuddyBoss? =  
-Yes! BuddyBoss forked bbPress and kept all the inner workings. Anything that works with bbPress works with BuddyBoss.  
+= Does it work with BuddyBoss? =
+Yes! BuddyBoss forked bbPress and kept all the inner workings. Anything that works with bbPress works with BuddyBoss.
 
-= Why am I not receiving notifications of my own topics/replies? =  
-Check the setting “Notify authors of their own posts” under both Topics and Replies.  
+= Why am I not receiving notifications of my own topics/replies? =
+Check the setting "Notify authors of their own posts" under both Topics and Replies.
 
-= Where are the settings located? =  
-As of version 2.0, settings are in their own **bbPress Notify (No-Spam)** menu item in the Admin dashboard.  
+= Where are the settings located? =
+As of version 2.0, settings are in their own **bbPress Notify (No-Spam)** menu item in the Admin dashboard.
 
-= People are getting timeouts when posting. Why? =  
-If many users are notified at once, the server may time out. Enable **Background Notifications** to offload the sending to wp-cron. For very large communities, consider the [Bulk Mailer add-on](https://usestrict.net/product/bbpress-notify-no-spam-bulk-mailer/?utm_source=bbpnns-readme&utm_medium=wporg&utm_campaign=bbpnns).  
+= People are getting timeouts when posting. Why? =
+If many users are notified at once, the server may time out. Enable **Background Notifications** to offload the sending to wp-cron. For very large communities, consider the [Bulk Mailer add-on](https://usestrict.net/bbpress-notify-premium/?utm_source=wporg-readme&utm_medium=plugin&utm_campaign=bulkmailer).
 
-= Can users opt out of notifications? =  
-Yes — with the [Opt-Out add-on](https://usestrict.net/product/bbpress-notify-no-spam-opt-out-add-on/?utm_source=bbpnns-readme&utm_medium=wporg&utm_campaign=bbpnns), users can unsubscribe with one click.  
+= Can users opt out of notifications? =
+Yes — with the [Opt-Out add-on](https://usestrict.net/bbpress-notify-premium/?utm_source=wporg-readme&utm_medium=plugin&utm_campaign=optout), users can unsubscribe with one click.
 
-= Does it integrate with membership or LMS plugins? =  
-Yes — we support popular tools like BuddyPress, BuddyBoss, MemberPress, LearnDash, AccessAlly, Ultimate Member, and Private Groups. See the Premium Add-Ons section for details.  
+= Does it integrate with membership or LMS plugins? =
+Yes — we support popular tools like BuddyPress, BuddyBoss, MemberPress, LearnDash, AccessAlly, Ultimate Member, and Private Groups. See the Premium Add-Ons section for details.
 
-= Can I customize the notifications? =  
-Absolutely. Developers have access to dozens of filters and actions. Non-coders can use settings screens to adjust templates and recipients.  
+= Can I customize the notifications? =
+Absolutely. Developers have access to dozens of filters and actions. Non-coders can use settings screens to adjust templates and recipients.
 
 ---
 
 == Screenshots ==
-1. General settings tab  
-2. Topics settings tab  
-3. Replies settings tab  
-4. Support tab  
+1. General settings tab
+2. Topics settings tab
+3. Replies settings tab
+4. Support tab
 
 == Changelog ==
+
+= 3.0.3 =
+* Fix escaped html in bbpnns addons screen.
+* Update tested up to.
+
 = 3.0.2 =
 * Remove filter_recepient functions that were no longer needed, but still got run and adversely impacted sites with many recipients.
 
@@ -143,7 +149,7 @@ Absolutely. Developers have access to dozens of filters and actions. Non-coders 
 
 = 2.18 =
 * Streamline amount of user data loaded to reduce memory footprint.
-* Fix deprecated notices under PHP8. 
+* Fix deprecated notices under PHP8.
 
 = 2.17.10 =
 * Also remove BuddyBoss notifications when inside ajax requests.
@@ -222,7 +228,7 @@ Absolutely. Developers have access to dozens of filters and actions. Non-coders 
 * Check that subscribed users really do exist before adding them to the recipient list.
 
 = 2.12 =
-* Prefer mb_encode_mimeheader() over iconv_mime_encode() for UTF-8 subject lines, if available. 
+* Prefer mb_encode_mimeheader() over iconv_mime_encode() for UTF-8 subject lines, if available.
 * Added extra debugging information to Support tab.
 
 = 2.11.1 =
@@ -249,10 +255,10 @@ Absolutely. Developers have access to dozens of filters and actions. Non-coders 
 = 2.9.2 =
 * Introduced bbpnns() function as wrapper to get global $bbPress_Notify_noSpam object.
 * Making $bbPress_Notify_noSpam->load_lib() public for ease of use.
-* Changed priorities for bbp_new_topic/bbp_new_reply so they can be overridden in time.  
+* Changed priorities for bbp_new_topic/bbp_new_reply so they can be overridden in time.
 
 = 2.9.1 =
-* Fixed bad private forum redirect for sites that don't use pretty permalinks. 
+* Fixed bad private forum redirect for sites that don't use pretty permalinks.
 
 = 2.9 =
 * Added option to automatically subcribe new users to all forums.
@@ -271,7 +277,7 @@ Absolutely. Developers have access to dozens of filters and actions. Non-coders 
 
 = 2.8 =
 * Added new feature - Auto subscribe forum users to newly created topic so they also get replies notifications. See bbPress Notify (No-Spam) > Settings > Topics tab > bbPress Forums Subscriptions Override section.
-* Added i18n files. 
+* Added i18n files.
 
 = 2.7 =
 * Work around membership plugins blocking content during mailouts.
@@ -280,10 +286,10 @@ Absolutely. Developers have access to dozens of filters and actions. Non-coders 
 * Added support for bbpress 2.6 moderation functionality.
 
 = 2.6 =
-* Changed behaviour of notify_authors checkbox: Originally it would only remove authors if they were already in the recipient list. Now it will also add authors if they're not in recipients and the setting is checked. 
+* Changed behaviour of notify_authors checkbox: Originally it would only remove authors if they were already in the recipient list. Now it will also add authors if they're not in recipients and the setting is checked.
 
 = 2.5.7 =
-* Call bbp_new_topic and bbp_new_reply in Dry Run with full param list to avoid breaking third-party plugins. 
+* Call bbp_new_topic and bbp_new_reply in Dry Run with full param list to avoid breaking third-party plugins.
 
 = 2.5.6 =
 * Fix login controller's maybe_add_redirect() to use given URL instead of pulling the permalink from the DB.
@@ -328,7 +334,7 @@ Absolutely. Developers have access to dozens of filters and actions. Non-coders 
 * Fix: make new argument forum_id optional for backwards compatibility with other plugins/customizations.
 
 = 2.1.13.1 =
-* Fix: missed one instance of the bbpnns_topic_url filter in previous commit. 
+* Fix: missed one instance of the bbpnns_topic_url filter in previous commit.
 
 = 2.1.13 =
 * Added feature: Topic and reply urls in private forums now go through the login screen instead of throwing a 404 error.
@@ -385,7 +391,7 @@ Absolutely. Developers have access to dozens of filters and actions. Non-coders 
 * Fix: Corrected instance of legacy options check.
 
 = 2.0.4 =
-* Fix: Occasionally the background notifications settings checkbox would not uncheck. 
+* Fix: Occasionally the background notifications settings checkbox would not uncheck.
 
 = 2.0.3 =
 * Fix: Typo in previous commit causing set_notice() errors.
