@@ -5,11 +5,11 @@ Author URI: https://www.usestrict.net/
 Plugin URI: https://usestrict.net/bbpress-notify-premium/
 Tags: bbpress, buddyboss, email notification, forum notifications, no spam
 Requires at least: 3.1
-Tested up to: 6.9.4
+Tested up to: 7.1.4
 Text Domain: bbpress-notify-nospam
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
-Stable Tag: 3.0.3
+Stable Tag: 3.0.4
 Requires PHP: 7.4
 
 Powerful, customizable email notifications for bbPress and BuddyBoss forums — without the spam.
@@ -87,6 +87,9 @@ Absolutely. Developers have access to dozens of filters and actions. Non-coders 
 4. Support tab
 
 == Changelog ==
+
+= 3.0.4 =
+* Fix: The "Send notification" checkbox could lose track of the forum when a topic was created from the new BuddyBoss "Start New Discussion" window, which sent the notification to the wrong people or caused a critical error.
 
 = 3.0.3 =
 * Fix escaped html in bbpnns addons screen.

@@ -1193,6 +1193,12 @@ class bbPress_Notify_noSpam_Controller_Common_Core extends bbPress_Notify_noSpam
 			$forum_id = bbp_get_topic_forum_id( $topic_id );
 		}
 
+		// A topic saved through bbp_insert_topic() reaches save_post before its
+		// forum meta is written, and BuddyBoss reads the forum from that meta only.
+		if ( ! $forum_id ) {
+			$forum_id = (int) wp_get_post_parent_id( $topic_id );
+		}
+
 		if ( true === apply_filters( 'bbpnns_skip_topic_notification', false, $forum_id, $topic_id ) ) {
 			$this->trace( 'Cutting process short due to bbpnns_skip_topic_notification filter.' );
 			return -3;

@@ -17,7 +17,7 @@ defined( 'ABSPATH' ) || exit;
  */
 class bbPress_Notify_noSpam /* phpcs:ignore PEAR.NamingConventions.ValidClassName.StartWithCapital,PEAR.NamingConventions.ValidClassName.Invalid */ {
 
-	const VERSION = '3.0.3';
+	const VERSION = '3.0.4';
 
 	/**
 	 * The singletons
